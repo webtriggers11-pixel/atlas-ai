@@ -1,5 +1,8 @@
 # Concepts & Interview Prep — Idea Atlas
 
+> **Note (Oct 2026):** this file covers V1 (the topic explorer). For interviews, study **`INTERVIEW_PREP_V2.md`**, which covers the current Atlas AI. The Alembic sections below are outdated: the project uses its own migration system in `backend/migrations/` (see ADR-001).
+
+
 Every concept used in this project, explained in plain English with a
 real example from our own codebase. Read this before your interview.
 Each section ends with likely interview questions and clean answers.
