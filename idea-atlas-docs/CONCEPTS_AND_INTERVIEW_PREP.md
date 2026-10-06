@@ -1,5 +1,8 @@
 # Concepts & Interview Prep — Idea Atlas
 
+> **OUTDATED — V1 only.** For interviews, study **`INTERVIEW_PREP_V2.md`** in the repo root (`atlas-ai\INTERVIEW_PREP_V2.md`), which covers the current Atlas AI (V2). The Alembic, React Flow and Railway sections below no longer apply: the project uses its own migration system in `backend/migrations/` (see ADR-001).
+
+
 Every concept used in this project, explained in plain English with a
 real example from our own codebase. Read this before your interview.
 Each section ends with likely interview questions and clean answers.
